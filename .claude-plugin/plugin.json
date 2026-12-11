@@ -1,0 +1,11 @@
+{
+  "name": "personal-injury-ai-skills",
+  "version": "0.1.0",
+  "description": "AI skills for plaintiff-side personal injury attorneys: discovery responses and other litigation workflows.",
+  "author": {
+    "name": "Andrew K. Gardner"
+  },
+  "repository": "https://github.com/spartyesq/personal-injury-ai-skills",
+  "license": "Apache-2.0",
+  "keywords": ["legal", "personal-injury", "litigation", "discovery", "plaintiff"]
+}

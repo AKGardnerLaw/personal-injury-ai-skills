@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "personal-injury-ai-skills",
+  "description": "AI skills for plaintiff-side personal injury attorneys.",
+  "owner": {
+    "name": "Andrew K. Gardner"
+  },
+  "plugins": [
+    {
+      "name": "personal-injury-ai-skills",
+      "source": "./",
+      "description": "AI skills for plaintiff-side personal injury attorneys: discovery responses and other litigation workflows.",
+      "author": {
+        "name": "Andrew K. Gardner"
+      },
+      "license": "Apache-2.0",
+      "category": "productivity",
+      "keywords": ["legal", "personal-injury", "litigation", "discovery", "plaintiff"]
+    }
+  ]
+}
